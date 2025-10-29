@@ -1,0 +1,687 @@
+Array
+(
+    [draw] => 1
+    [columns] => Array
+        (
+            [0] => Array
+                (
+                    [data] => id
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [1] => Array
+                (
+                    [data] => cedula
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [2] => Array
+                (
+                    [data] => apellidos
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [3] => Array
+                (
+                    [data] => fechaNacimiento
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [4] => Array
+                (
+                    [data] => nombre
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [5] => Array
+                (
+                    [data] => siglas
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [6] => Array
+                (
+                    [data] => nombreInstitucion
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [7] => Array
+                (
+                    [data] => area
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [8] => Array
+                (
+                    [data] => destreza
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [9] => Array
+                (
+                    [data] => genero
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [10] => Array
+                (
+                    [data] => nacionalidad
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [11] => Array
+                (
+                    [data] => idProvincia
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [12] => Array
+                (
+                    [data] => provincia
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [13] => Array
+                (
+                    [data] => idCanton
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [14] => Array
+                (
+                    [data] => canton
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [15] => Array
+                (
+                    [data] => idParroquia
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [16] => Array
+                (
+                    [data] => parroquia
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [17] => Array
+                (
+                    [data] => direccion
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [18] => Array
+                (
+                    [data] => telefono
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [19] => Array
+                (
+                    [data] => correo
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [20] => Array
+                (
+                    [data] => idifi
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [21] => Array
+                (
+                    [data] => nombreCorto
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [22] => Array
+                (
+                    [data] => tipoCuenta
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [23] => Array
+                (
+                    [data] => numeroCuenta
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [24] => Array
+                (
+                    [data] => isspol
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [25] => Array
+                (
+                    [data] => issfa
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [26] => Array
+                (
+                    [data] => iess
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [27] => Array
+                (
+                    [data] => area_mdh
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [28] => Array
+                (
+                    [data] => puntaje
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [29] => Array
+                (
+                    [data] => condicion_pobreza
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [30] => Array
+                (
+                    [data] => beneficios_mdh
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [31] => Array
+                (
+                    [data] => beneficiario_jovenes_1
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [32] => Array
+                (
+                    [data] => cumplimiento
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [33] => Array
+                (
+                    [data] => puntaje_num
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [34] => Array
+                (
+                    [data] => orden_puntaje
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [35] => Array
+                (
+                    [data] => mindedec_29600
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [36] => Array
+                (
+                    [data] => idCredencial
+                    [name] => 
+                    [searchable] => 1
+                    [orderable] => 1
+                    [search] => Array
+                        (
+                            [value] => 
+                            [regex] => 
+                            [fixed] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+        )
+
+    [order] => []
+    [start] => 0
+    [length] => 20
+    [search] => Array
+        (
+            [value] => 
+            [regex] => 
+            [fixed] => Array
+                (
+                )
+
+        )
+
+)

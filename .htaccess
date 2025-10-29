@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteBase /servidor/
+RewriteRule ^(.*)$ index.php [QSA,L]
